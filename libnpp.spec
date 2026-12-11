@@ -6,7 +6,7 @@
 
 Name:           libnpp
 Epoch:          1
-Version:        13.2.0.93
+Version:        13.3.0.6
 Release:        1%{?dist}
 Summary:        NVIDIA Performance Primitives libraries
 License:        CUDA Toolkit
@@ -120,6 +120,7 @@ sed -i \
 %{_includedir}/npps_initialization.h
 %{_includedir}/npps_statistics_functions.h
 %{_includedir}/npps_support_functions.h
+%{_includedir}/nppworkspace.h
 %{_libdir}/libnppc.so
 %{_libdir}/libnppial.so
 %{_libdir}/libnppicc.so
@@ -147,6 +148,9 @@ sed -i \
 %{_libdir}/libnpps_static.a
 
 %changelog
+* Fri Dec 11 2026 Simone Caronni <negativo17@gmail.com> - 1:13.3.0.6-1
+- Update to 13.3.0.6.
+
 * Sat Nov 28 2026 Simone Caronni <negativo17@gmail.com> - 1:13.2.0.93-1
 - Update to 13.2.0.93.
 
